@@ -13,12 +13,14 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
-          # Enable Pages automatically when the repository has no Pages site yet.
         with:
           enablement: true
       - name: Upload site
