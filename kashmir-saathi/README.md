@@ -13,9 +13,11 @@ A mobile-responsive destination and local-stay discovery guide for Jammu and Kas
 - Interactive MapLibre globe with Esri World Imagery tiles and destination markers.
 - Graceful map fallback: the directory remains usable if the external map library cannot load.
 - Destination detail dialogs and internal navigation.
-- Accommodation and dining directory with 20+ property/business profiles.
+- Accommodation and dining directory with 42 curated property/business profiles across Kashmir and Jammu.
 - Search, category filters, region filters and sorting.
-- Internal detail profiles with address, room-category, facilities, tariff, meal, hours and contact fields.
+- Expanded provider-sourced profiles with room categories and dimensions, facilities, dining outlets, operating hours, addresses, contact details and direct provider links where verified.
+- Provider-hosted official property photographs for selected hotels, with text fallback if an image host is unavailable.
+- New detailed official profiles for Taj Dal View, Radisson Collection Riverfront Srinagar, Radisson Hotel Srinagar, Radisson Blu Jammu, Welcomhotel Pine N Peak Pahalgam and Fortune Pahalgam.
 - Enquiry draft validation, local browser storage, copy fallback and print support.
 - Keyboard dismissal and focus return for detail dialogs.
 - Responsive layout, reduced-motion support and basic page metadata.
@@ -24,7 +26,7 @@ A mobile-responsive destination and local-stay discovery guide for Jammu and Kas
 
 Directory entries are discovery records, not endorsements or guarantees. Provider identities and selected address/contact details are based on publicly accessible provider, government or directory records. Current registration, operating status, room inventory, tariffs, menus, hours, facilities and availability must be reconfirmed with the provider.
 
-Tariffs are not fabricated. Where a current date-specific tariff is not supported by an attributable source, the page instructs visitors to obtain a written quotation.
+Tariffs are not fabricated. Where a current date-specific tariff is not supported by an attributable source, the page directs visitors to the provider's live booking channel or to obtain a written quotation. Provider-hosted images are loaded directly from official hotel media/gallery domains; image availability depends on those providers. The directory is curated and not a complete list of every registered property or dining business in Jammu and Kashmir.
 
 Useful primary references include:
 
@@ -33,6 +35,13 @@ Useful primary references include:
 - JKTDC official portal: https://jktdc.co.in/
 - Ministry of Tourism NIDHI directory: https://nidhi.tourism.gov.in/home/directory?categoryCode=01&pageno=1&stateCode=JK
 - Jammu Tourism: https://jammutourism.gov.in/
+- Taj Dal View official profile: https://www.tajhotels.com/en-in/hotels/taj-dal-view-srinagar
+- Radisson Collection Riverfront Srinagar: https://www.radissonhotels.com/en-us/hotels/radisson-collection-srinagar
+- Radisson Hotel Srinagar: https://www.radissonhotels.com/en-us/hotels/radisson-srinagar
+- Radisson Blu Jammu: https://www.radissonhotels.com/en-us/hotels/radisson-blu-jammu
+- Welcomhotel Pine N Peak Pahalgam: https://www.itchotels.com/in/en/welcomhotelpinenpeak-pahalgam
+- Fortune Pahalgam: https://www.itchotels.com/in/en/fortunepark-pahalgam
+- The LaLiT Grand Palace Srinagar: https://www.thelalit.com/the-lalit-srinagar/photo-gallery/
 
 ## Booking and backend status
 
